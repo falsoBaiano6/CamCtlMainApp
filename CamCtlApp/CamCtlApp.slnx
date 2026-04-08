@@ -1,0 +1,15 @@
+<Solution>
+  <Project Path="CamCtlApp.Droid/CamCtlApp.Droid.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="CamCtlApp.iOS/CamCtlApp.iOS.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="CamCtlApp.Mac/CamCtlApp.Mac.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="CamCtlApp.WinUI/CamCtlApp.WinUI.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="CamCtlApp/CamCtlApp.csproj" />
+</Solution>

@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Tom\\music\\LJS\\Camera Automation Project\\CamCtl Host Test SW\\CamCtlMainApp\\CamCtlApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4687AF-CDD2-4238-90C8-2C5777124639}|CamCtlApp\\CamCtlApp.csproj|f:\\tom\\music\\ljs\\camera automation project\\camctl host test sw\\camctlmainapp\\camctlapp\\camctlapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E4687AF-CDD2-4238-90C8-2C5777124639}|CamCtlApp\\CamCtlApp.csproj|solutionrelative:camctlapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E4687AF-CDD2-4238-90C8-2C5777124639}|CamCtlApp\\CamCtlApp.csproj|f:\\tom\\music\\ljs\\camera automation project\\camctl host test sw\\camctlmainapp\\camctlapp\\camctlapp\\camctlapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5E4687AF-CDD2-4238-90C8-2C5777124639}|CamCtlApp\\CamCtlApp.csproj|solutionrelative:camctlapp\\camctlapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 50,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "F:\\Tom\\music\\LJS\\Camera Automation Project\\CamCtl Host Test SW\\CamCtlMainApp\\CamCtlApp\\CamCtlApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "CamCtlApp\\MainPage.xaml.cs",
+              "ToolTip": "F:\\Tom\\music\\LJS\\Camera Automation Project\\CamCtl Host Test SW\\CamCtlMainApp\\CamCtlApp\\CamCtlApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "CamCtlApp\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T01:24:27.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CamCtlApp",
+              "DocumentMoniker": "F:\\Tom\\music\\LJS\\Camera Automation Project\\CamCtl Host Test SW\\CamCtlMainApp\\CamCtlApp\\CamCtlApp\\CamCtlApp.csproj",
+              "RelativeDocumentMoniker": "CamCtlApp\\CamCtlApp.csproj",
+              "ToolTip": "F:\\Tom\\music\\LJS\\Camera Automation Project\\CamCtl Host Test SW\\CamCtlMainApp\\CamCtlApp\\CamCtlApp\\CamCtlApp.csproj",
+              "RelativeToolTip": "CamCtlApp\\CamCtlApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-08T01:19:47.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
