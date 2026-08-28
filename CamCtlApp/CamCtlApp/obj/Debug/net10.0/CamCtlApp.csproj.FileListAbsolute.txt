@@ -1,0 +1,14 @@
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\bin\Debug\net10.0\CamCtlApp.deps.json
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\bin\Debug\net10.0\CamCtlApp.dll
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\bin\Debug\net10.0\CamCtlApp.pdb
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\obj\Debug\net10.0\CamCtlApp.csproj.AssemblyReference.cache
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\obj\Debug\net10.0\CamCtlApp.GeneratedMSBuildEditorConfig.editorconfig
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\obj\Debug\net10.0\CamCtlApp.AssemblyInfoInputs.cache
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\obj\Debug\net10.0\CamCtlApp.AssemblyInfo.cs
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\obj\Debug\net10.0\CamCtlApp.csproj.CoreCompileInputs.cache
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\obj\Debug\net10.0\CamCtlApp.sourcelink.json
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\obj\Debug\net10.0\XamlC.stamp
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\obj\Debug\net10.0\CamCtlApp.dll
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\obj\Debug\net10.0\refint\CamCtlApp.dll
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\obj\Debug\net10.0\CamCtlApp.pdb
+F:\Tom\music\LJS\Camera Automation Project\CamCtl Host Test SW\CamCtlMainApp\CamCtlApp\CamCtlApp\obj\Debug\net10.0\ref\CamCtlApp.dll

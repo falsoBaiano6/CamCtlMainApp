@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CamCtlApp.WinUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+10edad3860740ce4d264b4cad44aeda9dc17eb41")]
 [assembly: System.Reflection.AssemblyProductAttribute("CamCtlApp.WinUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CamCtlApp.WinUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

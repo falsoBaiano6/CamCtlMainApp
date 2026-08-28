@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "v6kQQ6RR8+g=",
+  "dgSpecHash": "+sAf88atUWg=",
   "success": true,
   "projectFilePath": "F:\\Tom\\music\\LJS\\Camera Automation Project\\CamCtl Host Test SW\\CamCtlMainApp\\CamCtlApp\\CamCtlApp.Droid\\CamCtlApp.Droid.csproj",
   "expectedPackageFiles": [
@@ -25,7 +25,7 @@
     "C:\\Users\\bltre\\.nuget\\packages\\microsoft.maui.essentials\\10.0.20\\microsoft.maui.essentials.10.0.20.nupkg.sha512",
     "C:\\Users\\bltre\\.nuget\\packages\\microsoft.maui.graphics\\10.0.20\\microsoft.maui.graphics.10.0.20.nupkg.sha512",
     "C:\\Users\\bltre\\.nuget\\packages\\microsoft.maui.resizetizer\\10.0.20\\microsoft.maui.resizetizer.10.0.20.nupkg.sha512",
-    "C:\\Users\\bltre\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.5\\microsoft.net.illink.tasks.10.0.5.nupkg.sha512",
+    "C:\\Users\\bltre\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.11\\microsoft.net.illink.tasks.10.0.11.nupkg.sha512",
     "C:\\Users\\bltre\\.nuget\\packages\\xamarin.android.glide\\4.16.0.14\\xamarin.android.glide.4.16.0.14.nupkg.sha512",
     "C:\\Users\\bltre\\.nuget\\packages\\xamarin.android.glide.annotations\\4.16.0.14\\xamarin.android.glide.annotations.4.16.0.14.nupkg.sha512",
     "C:\\Users\\bltre\\.nuget\\packages\\xamarin.android.glide.disklrucache\\4.16.0.14\\xamarin.android.glide.disklrucache.4.16.0.14.nupkg.sha512",
